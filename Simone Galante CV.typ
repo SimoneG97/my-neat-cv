@@ -13,24 +13,12 @@
     address: [Italia, Abruzzo, Pescara],
     phone: "+39 327 9188085",
     position: ("Software Engineer"),
-    // website: "https://docbrownlabs.com",
-    // twitter: "docbrown1955",
     website: "simoneg97.github.io",
     github: "github.com/SimoneG97",
-    // gitlab: "",
     linkedin: "linkedin.com/in/simone-galante-3125b0257",
-    // researchgate: "emmett-brown",
-    // scholar: "",
-    // orcid: "0000-0000-0000-1955",
   ),
   profile-picture: image("profile.jpg"),
   accent-color: rgb("#4682b4"),
-  // font-color: rgb("#333333"),
-  // date: datetime.today().display("[month repr:long] [year]"),
-  // heading-font: "Fira Sans",
-  // body-font: ("Noto Sans", "Roboto"),
-  // paper-size: "us-letter",
-  // side-width: 4cm,
   gdpr: true,
   footer: auto
 )
@@ -40,12 +28,12 @@
   I've always loved everything related to CS and I think in this field you never stop learning. \
 
   I have a experience in building backend applications, especially focusing on performance optimizations.
-  All projects I've worked were setup to be Docker-friendly. \
+  All projects I've worked were mostly containerized. \
 
   Throughout the projects I've worked on, I've have used specialized technologies, like OPC-UA for IIoT, ANTLR
   to designing a DSL and OR-Tools for IP/LP problems. \
 
-  I have used Python and Java for big projects, Scala and C\# on smaller side-projects and Rust
+  I have used Python, Java and Kotlin for big projects, Scala and C\# on smaller side-projects and Rust
   for personal projects and would love to try programming with it for work.
 
   Also please check out my website for more info!
@@ -70,18 +58,21 @@
 
   = Programming
   #item-with-level("Java", 5)
-  #item-with-level("Python", 4)
-  #item-with-level("Rust", 2)
+  #item-with-level("Kotlin", 4)
+  #item-with-level("Python", 3)
+  #item-with-level("Rust", 3)
   #item-with-level("Scala", 2)
   #item-with-level("C#", 1)
 
   = Technologies
   #item-with-level("Docker", 5)
+  #item-with-level("Kubernetes", 4)
+  #item-with-level("Terraform", 2)
   #item-with-level("Jenkins", 3)
-  #item-with-level("Kubernetes", 2)
 
   = Cloud Platforms
   #item-with-level("Microsoft Azure", 4)
+  #item-with-level("GitHub", 4)
   #item-with-level("Google Cloud Platform", 2)
 
   = Other Skills
@@ -112,12 +103,27 @@
 = Professional Experience
 #entry(
   title: "Software Engineer",
-  date: "Present -\nJune 2024",
+  date: "Present -\nMay 2026",
+  institution: {[*PagoPA S.p.A. (Product company)*]},
+  location: "Remote (Main office - Rome)",
+)[
+  #underline[Domain]: Payment Systems \
+  #underline[Main stack]: Kotlin, Java, Typescript \
+  #underline[Technologies]: Docker, K8s, Terraform, Azure DevOps, GitHub \
+
+  Development of new features and maintenance of systems composed of microservices which:
+    - Process \~300.000 payments per day
+    - Allows service management employees to check the complete lifecycle of a transaction which terminated with an error
+]
+
+#entry(
+  title: "Software Engineer",
+  date: "May 2026 -\nJune 2024",
   institution: {[*Ready2Use S.r.l. (Consulting company)*]},
   location: "Italia, Abruzzo, Pescara",
 )[
   #entry(
-    date: "Present -\nApril 2025",
+    date: "May 2026 -\nApril 2025",
     institution: {[*Zurich 4Care S.p.A.*]}
   )[
     #underline[Domain]: Life & Health Insurance Management Platform \
@@ -169,7 +175,7 @@
   location: "Italia, Abruzzo, Pescara",
 )[
   #underline[Domain]: Industral Production ERP & MES \
-  #underline[Main stack]: Python, FastAPI, Pydantic, Docker, Google OR-Tools \
+  #underline[Main stack]: Python, FastAPI, Pydantic, Google OR-Tools \
   #underline[Technologies]: Docker, Linux, Azure DevOps \
 
   - Developed a MSSQL DB comparator with a "diff"-able report.
